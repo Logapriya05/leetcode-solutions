@@ -86,7 +86,9 @@
   "reshape-the-matrix",
   "spiral-matrix-ii",
   "majority-element-ii",
-  "diagonal-traverse"
+  "diagonal-traverse",
+  "max-consecutive-ones",
+  "robot-bounded-in-circle"
  ],
  "10-dsa-strings-maths": [
   "length-of-last-word",
@@ -101,7 +103,9 @@
   "reverse-integer",
   "integer-to-roman",
   "count-primes",
-  "multiply-strings"
+  "multiply-strings",
+  "zigzag-conversion",
+  "add-binary"
  ],
  "11-dsa-hashing": [
   "contains-duplicate",
@@ -142,7 +146,15 @@
   "minimum-number-of-operations-to-make-array-empty",
   "reduce-array-size-to-the-half",
   "max-sum-of-a-pair-with-equal-sum-of-digits",
-  "count-nice-pairs-in-an-array"
+  "count-nice-pairs-in-an-array",
+  "find-all-duplicates-in-an-array",
+  "count-elements-with-maximum-frequency",
+  "degree-of-an-array",
+  "find-words-that-can-be-formed-by-characters",
+  "detect-squares",
+  "least-number-of-unique-integers-after-k-removals",
+  "find-all-numbers-disappeared-in-an-array",
+  "insert-delete-getrandom-o1-duplicates-allowed"
  ],
  "12-dsa-prefix-sums": [
   "running-sum-of-1d-array",
@@ -168,9 +180,11 @@
   "binary-subarrays-with-sum",
   "partition-array-into-three-parts-with-equal-sum",
   "count-vowel-strings-in-ranges",
-  "count-number-of-nice-subarrays",
   "longest-well-performing-interval",
-  "number-of-submatrices-that-sum-to-target"
+  "number-of-submatrices-that-sum-to-target",
+  "number-of-ways-to-split-array",
+  "plates-between-candles",
+  "make-sum-divisible-by-p"
  ],
  "13-dsa-two-pointers": [
   "reverse-string",
@@ -198,7 +212,10 @@
   "minimize-maximum-pair-sum-in-array",
   "push-dominoes",
   "count-the-number-of-fair-pairs",
-  "number-of-subsequences-that-satisfy-the-given-sum-condition"
+  "number-of-subsequences-that-satisfy-the-given-sum-condition",
+  "next-greater-element-iii",
+  "divide-players-into-teams-of-equal-skill",
+  "sort-array-by-parity-ii"
  ],
  "14-dsa-sliding-window": [
   "maximum-average-subarray-i",
@@ -239,7 +256,11 @@
   "longest-nice-substring",
   "replace-the-substring-for-balanced-string",
   "take-k-of-each-character-from-left-and-right",
-  "count-subarrays-with-fixed-bounds"
+  "count-subarrays-with-fixed-bounds",
+  "longest-substring-of-all-vowels-in-order",
+  "maximum-length-substring-with-two-occurrences",
+  "count-vowel-substrings-of-a-string",
+  "count-number-of-nice-subarrays"
  ],
  "15-dsa-linked-lists": [
   "middle-of-the-linked-list",
@@ -267,7 +288,11 @@
   "merge-in-between-linked-lists",
   "odd-even-linked-list",
   "remove-duplicates-from-sorted-list-ii",
-  "reverse-nodes-in-k-group"
+  "reverse-nodes-in-k-group",
+  "find-the-duplicate-number",
+  "rotate-list",
+  "partition-list",
+  "lfu-cache"
  ],
  "16-dsa-sorting-intervals": [
   "relative-sort-array",
@@ -294,7 +319,12 @@
   "teemo-attacking",
   "maximum-length-of-pair-chain",
   "my-calendar-ii",
-  "set-intersection-size-at-least-two"
+  "set-intersection-size-at-least-two",
+  "minimum-absolute-difference",
+  "sort-the-matrix-diagonally",
+  "minimum-increment-to-make-array-unique",
+  "divide-intervals-into-minimum-number-of-groups",
+  "remove-covered-intervals"
  ],
  "17-dsa-binary-search": [
   "binary-search",
@@ -335,7 +365,9 @@
   "minimum-speed-to-arrive-on-time",
   "minimize-the-maximum-difference-of-pairs",
   "maximum-number-of-removable-characters",
-  "find-k-th-smallest-pair-distance"
+  "find-k-th-smallest-pair-distance",
+  "kth-missing-positive-number",
+  "heaters"
  ],
  "18-dsa-recursion": [
   "fibonacci-number",
@@ -350,7 +382,9 @@
   "power-of-four",
   "elimination-game",
   "find-kth-bit-in-nth-binary-string",
-  "count-of-smaller-numbers-after-self"
+  "count-of-smaller-numbers-after-self",
+  "integer-to-english-words",
+  "count-good-numbers"
  ],
  "19-dsa-backtracking": [
   "subsets",
@@ -378,7 +412,8 @@
   "n-queens-ii",
   "beautiful-arrangement",
   "matchsticks-to-square",
-  "remove-invalid-parentheses"
+  "remove-invalid-parentheses",
+  "gray-code"
  ],
  "20-dsa-stacks-queues": [
   "valid-parentheses",
@@ -406,7 +441,10 @@
   "design-circular-deque",
   "reverse-substrings-between-each-pair-of-parentheses",
   "score-of-parentheses",
-  "number-of-atoms"
+  "number-of-atoms",
+  "minimum-number-of-swaps-to-make-the-string-balanced",
+  "design-browser-history",
+  "basic-calculator"
  ],
  "21-dsa-monotonic-stacks": [
   "next-greater-element-i",
@@ -421,7 +459,8 @@
   "next-greater-node-in-linked-list",
   "car-fleet",
   "remove-duplicate-letters",
-  "maximal-rectangle"
+  "maximal-rectangle",
+  "longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit"
  ],
  "22-dsa-binary-trees": [
   "binary-tree-preorder-traversal",
@@ -462,7 +501,9 @@
   "sum-of-left-leaves",
   "maximum-difference-between-node-and-ancestor",
   "find-duplicate-subtrees",
-  "binary-tree-cameras"
+  "binary-tree-cameras",
+  "populating-next-right-pointers-in-each-node",
+  "amount-of-time-for-binary-tree-to-be-infected"
  ],
  "23-dsa-binary-search-trees": [
   "search-in-a-binary-search-tree",
@@ -518,7 +559,9 @@
   "remove-stones-to-minimize-the-total",
   "longest-happy-string",
   "maximum-number-of-events-that-can-be-attended",
-  "smallest-range-covering-elements-from-k-lists"
+  "smallest-range-covering-elements-from-k-lists",
+  "minimum-number-of-refueling-stops",
+  "meeting-rooms-iii"
  ],
  "25-dsa-tries": [
   "implement-trie-prefix-tree",
@@ -533,7 +576,8 @@
   "counting-words-with-a-given-prefix",
   "remove-sub-folders-from-the-filesystem",
   "find-the-length-of-the-longest-common-prefix",
-  "stream-of-characters"
+  "stream-of-characters",
+  "concatenated-words"
  ],
  "26-dsa-graph-traversal": [
   "flood-fill",
@@ -574,7 +618,10 @@
   "find-center-of-star-graph",
   "time-needed-to-inform-all-employees",
   "count-unreachable-pairs-of-nodes-in-an-undirected-graph",
-  "sum-of-distances-in-tree"
+  "sum-of-distances-in-tree",
+  "minesweeper",
+  "shortest-path-in-a-grid-with-obstacles-elimination",
+  "loud-and-rich"
  ],
  "27-dsa-topological-sort-dsu": [
   "course-schedule",
@@ -616,7 +663,9 @@
   "find-minimum-time-to-reach-last-room-i",
   "minimum-cost-to-make-at-least-one-valid-path-in-a-grid",
   "design-graph-with-shortest-path-calculator",
-  "minimum-cost-to-reach-destination-in-time"
+  "minimum-cost-to-reach-destination-in-time",
+  "trapping-rain-water-ii",
+  "find-the-safest-path-in-a-grid"
  ],
  "29-dsa-greedy": [
   "assign-cookies",
@@ -644,7 +693,10 @@
   "minimum-subsequence-in-non-increasing-order",
   "video-stitching",
   "advantage-shuffle",
-  "minimum-number-of-taps-to-open-to-water-a-garden"
+  "minimum-number-of-taps-to-open-to-water-a-garden",
+  "increasing-triplet-subsequence",
+  "separate-black-and-white-balls",
+  "lexicographically-smallest-palindrome"
  ],
  "30-dsa-dp-basics": [
   "climbing-stairs",
@@ -685,7 +737,10 @@
   "number-of-smooth-descent-periods-of-a-stock",
   "maximum-alternating-subsequence-sum",
   "count-vowels-permutation",
-  "student-attendance-record-ii"
+  "student-attendance-record-ii",
+  "domino-and-tromino-tiling",
+  "frog-jump",
+  "time-needed-to-rearrange-a-binary-string"
  ],
  "31-dsa-dp-grid-knapsack": [
   "unique-paths",
@@ -713,7 +768,10 @@
   "maximum-total-reward-using-operations-i",
   "minimize-the-difference-between-target-and-chosen-elements",
   "number-of-ways-to-earn-points",
-  "profitable-schemes"
+  "profitable-schemes",
+  "longest-increasing-path-in-a-matrix",
+  "maximum-non-negative-product-in-a-matrix",
+  "partition-array-for-maximum-sum"
  ],
  "32-dsa-dp-subsequences-intervals": [
   "longest-increasing-subsequence",
@@ -741,7 +799,8 @@
   "minimum-insertion-steps-to-make-a-string-palindrome",
   "stone-game-ii",
   "minimum-score-triangulation-of-polygon",
-  "regular-expression-matching"
+  "regular-expression-matching",
+  "uncrossed-lines"
  ],
  "33-dsa-bit-manipulation": [
   "number-of-1-bits",
@@ -756,7 +815,8 @@
   "xor-operation-in-an-array",
   "single-number-iii",
   "maximum-product-of-word-lengths",
-  "number-of-wonderful-substrings"
+  "number-of-wonderful-substrings",
+  "divide-two-integers"
  ],
  "34-sql-dbms": [
   "recyclable-and-low-fat-products",
