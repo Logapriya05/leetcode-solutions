@@ -1,0 +1,46 @@
+name: Sort solutions into topic folders
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One run at a time, so two quick submissions cannot clash.
+concurrency:
+  group: organize
+  cancel-in-progress: false
+
+jobs:
+  organize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Let LeetGit finish saving
+        run: sleep 20
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Move new solutions
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python3 .github/organize.py
+            git add -A
+            if git diff --cached --quiet; then
+              echo "Nothing to move."
+              exit 0
+            fi
+            git commit -q -m "Sort solutions into topic folders"
+            if git push -q origin HEAD:main; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "Could not push after 3 attempts."
+          exit 1
